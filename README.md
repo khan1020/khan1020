@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Afzal Khan</h1>
-<img src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="200">
+<img align="center" src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="200">
 <br><br>
 <h3 align="center">A passionate computer science graduate focused in AI development and Web app and from Pakistan</h3>
 
