@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on [Psychiatric Hospital management Web](https://github.com/khan1020/neuro-mind-care)
 
-- 🌱 I’m currently learning **Ai engineer and SQA**
+- 🌱 I’m currently learning **Ai engineering and SQA**
 
 - 🤝 I’m looking for help with [Psychiatric Hospital management Web](https://github.com/khan1020/neuro-mind-care)
 
