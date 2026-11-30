@@ -1,6 +1,7 @@
 <h1 align="center">Hi 👋, I'm Afzal Khan</h1>
-<img align="center" src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="200">
-<br><br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="200" alt="Animated GIF">
+</p><br><br>
 <h3 align="center">A passionate computer science graduate focused in AI development and Web app and from Pakistan</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=khan1020&label=Profile%20views&color=0e75b6&style=flat" alt="khan1020" /> </p>
