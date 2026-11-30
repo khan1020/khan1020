@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Afzal Khan</h1>
 <h3 align="center">A passionate computer science graduate focused in AI development and Web app and from Pakistan</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=khan1020&label=Profile%14views&color=0e75b6&style=flat" alt="khan1020" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=khan1020&label=Profileviews&color=0e75b6&style=flat" alt="khan1020" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khan1020" alt="khan1020" /></a> </p>
 
